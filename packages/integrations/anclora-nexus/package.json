@@ -12,7 +12,7 @@
     "@anclora/filestudio-core": "workspace:*",
     "@anclora/filestudio-sdk": "workspace:*",
     "@hono/node-server": "^2.1.8",
-    "hono": "^4.13.11",
+    "hono": "^4.13.16",
     "zod": "^4.6.7"
   },
   "devDependencies": {
